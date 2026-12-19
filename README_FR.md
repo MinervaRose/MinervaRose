@@ -42,6 +42,13 @@ Cinq projets, cinq points de départ. À vous de suivre celui qui vous intrigue.
 - **05 / Outils de développement** · [Clues](https://github.com/MinervaRose/clues)  
   Analyse d'exceptions Python orientée preuves, avec tests et rapports de diagnostic.
 
+### Premières lueurs
+
+Un peu d'archéologie technique pour les curieux : deux archives retraçant les premiers chapitres de mon parcours technologique.
+
+- ✨ [First Sparks](https://github.com/MinervaRose/Zenva-certificates) — Exploration des technologies immersives, de la vision par ordinateur, de la science des données et des technologies éducatives.
+- 🔭 [The First Blueprints](https://github.com/MinervaRose/first-blueprints) — Bourses d'études, Nanodegrees, premiers projets d'ingénierie et expérimentations indépendantes en IA.
+
 ### Ma manière de travailler
 
 ```text
