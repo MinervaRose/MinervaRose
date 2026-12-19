@@ -41,6 +41,13 @@ Five projects, five different starting points. Follow whichever catches your int
 - **05 / Developer tooling** · [Clues](https://github.com/MinervaRose/clues)  
   Evidence-oriented exception investigation in Python, with tests and diagnostic reports.
 
+### Earlier Light
+
+A little technical archaeology for the curious: two companion archives tracing earlier chapters of my technical journey.
+
+- ✨ [First Sparks](https://github.com/MinervaRose/Zenva-certificates) — Exploring immersive technologies, computer vision, data science and educational technology.
+- 🔭 [The First Blueprints](https://github.com/MinervaRose/first-blueprints) — Scholarships, Nanodegrees, early engineering projects and independent AI experiments.
+
 ### How I work
 
 ```text
