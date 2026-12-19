@@ -43,10 +43,11 @@ Five projects, five different starting points. Follow whichever catches your int
 
 ### Earlier Light
 
-A little technical archaeology for the curious: two companion archives tracing earlier chapters of my technical journey.
+A little technical archaeology for the curious: three companion archives tracing earlier chapters of my technical journey.
 
 - ✨ [First Sparks](https://github.com/MinervaRose/Zenva-certificates) — Exploring immersive technologies, computer vision, data science and educational technology.
 - 🔭 [The First Blueprints](https://github.com/MinervaRose/first-blueprints) — Scholarships, Nanodegrees, early engineering projects and independent AI experiments.
+- 🎓 [From Models to Systems](https://github.com/MinervaRose/from-models-to-systems) — My MSc in Artificial Intelligence (First Class Honours), bringing together applied AI, systems engineering and scientific exploration.
 
 ### How I work
 
